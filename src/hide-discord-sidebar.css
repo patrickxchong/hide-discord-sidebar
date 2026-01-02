@@ -51,6 +51,43 @@ body.hide-dis-bar.channel-hide div[class*="sidebarList"]:hover > * {
   /* display: flex; */
 }
 
+body.hide-dis-bar.channel-hide [aria-label="User area"] {
+  width: 0 !important;
+  min-width: 0 !important;
+  padding-left: 7.5vmin !important;
+}
+
+body.hide-dis-bar.channel-hide [aria-label="User area"]:hover {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 0.15s ease;
+  width: calc(100% - var(--custom-panels-spacing) * 2) !important;
+  background: var(--background-gradient-highest,var(--background-base-low));
+  padding-left: 0 !important;
+}
+
+body.hide-dis-bar.channel-hide [aria-label="User area"] [class*="container"] {
+  margin-left: -8vmin;
+}
+
+body.hide-dis-bar.channel-hide [aria-label="User area"]:hover [class*="container"] {
+  margin-left: unset;
+}
+
+body.hide-dis-bar.channel-hide [aria-label="User area"] [class*="buttons"] {
+  visibility: hidden;
+}
+
+body.hide-dis-bar.channel-hide [aria-label="User area"]:hover [class*="buttons"]{
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 0.15s ease;
+  background: var(--background-gradient-highest,var(--background-base-low));
+  padding-left: 0 !important;
+}
+
 /* Fix layout issue in Firefox */
 body.hide-dis-bar div[class^="sidebar_"] {
   width: auto;
@@ -88,3 +125,6 @@ body.hide-dis-bar div[class^="sidebar_"] {
   height: 18px;
   margin-left: 5px;
 }
+
+
+
